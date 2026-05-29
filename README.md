@@ -1,5 +1,5 @@
-## Hi there 👋
-<h1>Welcome, Here, It's Abie Prayoga Alfarisi. Running on caffeine and instinct.</h1>
+## Welcome, Here, It's Abie Prayoga Alfarisi 🐺
+<h1>Running on caffeine and instinct. Fur, code, and midnight deploys.</h1>
 <img src="./Untitled481_20250711125724.png" alt="Header" width="100%"/>
 
 
