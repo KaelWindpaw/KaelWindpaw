@@ -1,4 +1,7 @@
 ## Hi there 👋
+<h1>Welcome, Here, It's Abie Prayoga Alfarisi. Running on caffeine and instinct.</h1>
+<img src="./Untitled481_20250711125724.png" alt="Header" width="100%"/>
+
 
 <!--
 **KaelWindpaw/KaelWindpaw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
