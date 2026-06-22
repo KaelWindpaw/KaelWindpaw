@@ -1,6 +1,6 @@
 ## Welcome, Here, It's Abie Prayoga Alfarisi 🐺
 <h1>Running on caffeine and instinct. Fur, code, and midnight deploys.</h1>
-<img src="./Untitled481_20250711125724.png" alt="Header" width="100%"/>
+<img src="./IMG_20260622_140134.jpg" alt="Header" width="100%"/>
 
 
 <!--
